@@ -283,3 +283,5 @@ Use Cases are given below, and each includes related Functional (FRs) and Non-Fu
 * The UI will be console-based.
 * The software is built using the latest version of .NET (currently v10)
 
+# UI Prototype
+Activity flow for this software is shown on the [[Prototype]] page.
