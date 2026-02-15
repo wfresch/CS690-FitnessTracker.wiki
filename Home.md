@@ -6,7 +6,7 @@ An app for tracking fitness progress
 # Scenario - [[A Day in the Life of Ryan|Scenario]]
 
 # Business Requirements
-We create a software that tracks fitness progress in an easy manner.
+We create a software that tracks fitness progress in an easy manner.  The app favors simplicity over features, in hopes that workouts will be tracked as quickly and pain-free as possible.
 
 # Use Cases, including Functional and Non-Functional Requirements
 
@@ -279,4 +279,7 @@ Use Cases are given below, and each includes related Functional (FRs) and Non-Fu
 [NFR11: If no custom Weightlifting workout types exist and Rename or Remove Weightlifting Workout is chosen, display a message.](https://github.com/wfresch/CS690-FitnessTracker/issues/43)\
 [NFR12: Before renaming or removing a Weightlifting workout, prompt Admin with a confirmation message (Are you sure?)](https://github.com/wfresch/CS690-FitnessTracker/issues/45)
 
+# Constraints
+* The UI will be console-based.
+* The software is built using the latest version of .NET (currently v10)
 
