@@ -41,8 +41,8 @@ Use Cases are given below, and each includes related Functional (FRs) and Non-Fu
 [NFR1: If no users exist, provide a message asking user to first create a User in Admin mode](https://github.com/wfresch/CS690-FitnessTracker/issues/3)
 
 ### UC2: Collect weightlifting data
-Actor: User
-Flow:
+**Actor:** User\
+**Flow:**
 1. User opens app
 2. User chooses User menu
 3. User signs-in
@@ -69,8 +69,8 @@ Flow:
 
 ## Show workout data
 ### UC11: Show workout data
-Actor: User
-Flow:
+**Actor:** User\
+**Flow:**
 1. User opens app
 2. User chooses User menu
 3. User signs-in
@@ -92,8 +92,8 @@ Flow:
 
 ##	Manage Users
 ### UC3: Add a User
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Users
@@ -112,8 +112,8 @@ Flow:
 [NFR2: When adding a user with a duplicate name, prompt Admin to use a different name or cancel.](https://github.com/wfresch/CS690-FitnessTracker/issues/20)
 
 ### UC4: Remove a User
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Users
@@ -135,8 +135,8 @@ Flow:
 
 ## Manage Workouts > Manage Movement Workout Types
 ### UC5: Add movement workout
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Movement Workouts
@@ -157,8 +157,8 @@ Flow:
 [NFR6: A default set of Movement Workouts exist and cannot be modified or removed.](https://github.com/wfresch/CS690-FitnessTracker/issues/32)
 
 ### UC6: Rename movement workout
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Movement Workouts
@@ -183,8 +183,8 @@ Flow:
 [NFR8: Before renaming or removing a Movement workout, prompt Admin with a confirmation message (Are you sure?)](https://github.com/wfresch/CS690-FitnessTracker/issues/33)
 
 ### UC7: Remove movement workout
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Movement Workouts
@@ -208,8 +208,8 @@ Flow:
 
 ## Manage Workouts > Manage Weightlifting Workout Types
 ### UC8: Add weightlifting workout
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Weightlifting Workouts
@@ -230,8 +230,8 @@ Flow:
 [NFR10: A default set of Weightlifting Workouts exist and cannot be modified or removed.](https://github.com/wfresch/CS690-FitnessTracker/issues/41)
 
 ### UC9: Rename weightlifting workout
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Weightlifting Workouts
@@ -256,8 +256,8 @@ Flow:
 [NFR12: Before renaming or removing a Weightlifting workout, prompt Admin with a confirmation message (Are you sure?)](https://github.com/wfresch/CS690-FitnessTracker/issues/45)
 
 ### UC10: Remove weightlifting workout
-Actor: Admin
-Flow:
+**Actor:** Admin\
+**Flow:**
 1. User opens app
 2. User chooses Admin menu
 3. Admin chooses Manage Weightlifting Workouts
