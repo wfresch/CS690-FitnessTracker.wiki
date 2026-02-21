@@ -287,5 +287,9 @@ Please note:
 * The UI will be console-based.
 * The software is built using the latest version of .NET (currently v10)
 
-# UI Prototype
-Activity flow for this software is shown on the [[Prototype]] page.
+# Helpful Diagrams
+* [[Activity Diagrams|Activity-Diagrams]] - Provides detailed activity flow.
+* [[Domain Model|Domain-Model]] - Underlying objects used for this app.
+* [[Architecture]] - Provides two different views into the overall architecture.
+* UI/Console Commands
+
