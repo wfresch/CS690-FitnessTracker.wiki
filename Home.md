@@ -13,7 +13,7 @@ We create a software that tracks fitness progress in an easy manner.  The app fa
 Use Cases are given below, and each includes related Functional (FRs) and Non-Functional Requirements (NFRs).  
 
 Please note:
-* All FRs and NFRs link to a prioritized issue on the [Issues](https://github.com/wfresch/CS690-FitnessTracker/issues) page.
+* All FRs and NFRs link to a prioritized issue on the [Issues](https://github.com/wfresch/CS690-FitnessTracker/issues) page.  The requirements are prioritized according to a) how critical each issue is in order for an MVP (minimally-viable product) and b) whether or not each issue blocks one or more other issues from development.  In other words, we want to remove roadblocks as soon as possible.
 * There are several FRs and NFRs that are common among multiple Use-Cases.  This is because there are certain menus and prompts that must exist in order for multiple features to be delivered.  For instance, an Admin menu must exist before any Users or Workout types can be added or removed.
 
 ## Collect workout data
