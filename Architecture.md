@@ -1,5 +1,3 @@
-# Architecture
-
 ## High Level
 At a high level, the following diagram shows the different parts of our application.  These pieces include:
 * End-users will interact with a console interface.
