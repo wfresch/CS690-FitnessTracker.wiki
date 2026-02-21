@@ -291,5 +291,5 @@ Please note:
 * [[Activity Diagrams|Activity-Diagrams]] - Provides detailed activity flow.
 * [[Domain Model|Domain-Model]] - Underlying objects used for this app.
 * [[Architecture]] - Provides two different views into the overall architecture.
-* UI/Console Commands
+* [[UI/Console Commands|Console-Commands]] - A hierarchical view of the commands offered via the UI.
 
