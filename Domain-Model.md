@@ -1,5 +1,3 @@
-# Domain Model
-
 The Domain Model consists of 6 classes (shown further below).  A brief description of each is as follows:
 
 ## Classes
