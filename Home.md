@@ -10,7 +10,11 @@ We create a software that tracks fitness progress in an easy manner.  The app fa
 
 # Use Cases, including Functional and Non-Functional Requirements
 
-Use Cases are given below, and each includes related Functional (FRs) and Non-Functional Requirements (NFRs).  Note that there are several FRs and NFRs that are common among multiple Use-Cases.  This is because there are certain menus and prompts that must exist in order for multiple features to be delivered.  For instance, an Admin menu must exist before any Users or Workout types can be added or removed.
+Use Cases are given below, and each includes related Functional (FRs) and Non-Functional Requirements (NFRs).  
+
+Please note:
+* All FRs and NFRs link to a prioritized issue on the [Issues](https://github.com/wfresch/CS690-FitnessTracker/issues) page.
+* There are several FRs and NFRs that are common among multiple Use-Cases.  This is because there are certain menus and prompts that must exist in order for multiple features to be delivered.  For instance, an Admin menu must exist before any Users or Workout types can be added or removed.
 
 ## Collect workout data
 ### UC1: Collect movement data
