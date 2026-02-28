@@ -8,4 +8,4 @@
 * [Domain Model](Domain-Model)
 
 ## Documentation
-* [Console Commands](Console-Commands)
+* [UI / Console Commands](Console-Commands)
