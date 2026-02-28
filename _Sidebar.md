@@ -1,4 +1,4 @@
-# Documentation Home
+# Wiki Home
 * [[Home]]
 * [Problem Scenario](Scenario)
 
