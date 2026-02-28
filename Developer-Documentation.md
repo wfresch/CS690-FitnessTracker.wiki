@@ -16,3 +16,7 @@ This document describes how to replicate the development environment for this pr
 If you can see the tests passing, you have successfully setup the development environment.
 
 ### Running
+* Navigate to the project directory
+  * Change directory to solution: `cd CS690-FitnessTracker`
+  * Change directory to project: `cd FitnessTracker`
+  * Run the project: `dotnet run`
