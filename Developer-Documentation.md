@@ -1,7 +1,7 @@
 This document describes how to replicate the development environment for this project.
 
 ### SDK & Tools
-* Install .NET SDK Version 8 from the official page [.NET SDK](http://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro.
+* Install .NET SDK Version 10 from the official page [.NET SDK](http://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro.
 * Install Git from the official page [GIT](https://git-scm.com/) or through packages in your linux distro.
 
 ### Clone the repository for local development
