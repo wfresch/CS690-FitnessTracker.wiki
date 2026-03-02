@@ -6,7 +6,6 @@ This document is to show how to run and use a running application.
 ## Usage
 
 ### Quick Links
-Main Menu - Select User Mode or Admin Mode
   * [Admin Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#admin-options)
     * [Manage Users](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-users)
     * [Manage Workout Types](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-workout-types)
