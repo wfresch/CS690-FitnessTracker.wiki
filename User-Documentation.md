@@ -1,6 +1,6 @@
 This document is to show how to run and use a running application.
 
-### Run the application
+## Run the application
 * You can follow the steps in the [deployment documentation](Deployment-Documentation) to run the application locally.
 
 ## Usage
@@ -91,6 +91,12 @@ However, as long as at least one User exists, the list of available users is sho
 * ... and then shown a confirmation message:
 
 <kbd><img width="292" height="85" alt="Screenshot 2026-03-01 215241" src="https://github.com/user-attachments/assets/45362bfc-0ad6-4b25-affc-acdfa63f050e" /></kbd>
+
+### User Options
+
+#### Log Workout
+
+#### View Stats
 
 
 
