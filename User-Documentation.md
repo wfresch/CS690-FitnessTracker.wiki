@@ -50,14 +50,10 @@ However, as long as at least one User exists, the list of available users is sho
 
 <kbd><img width="245" height="103" alt="008_ManageWorkoutSubtypes" src="https://github.com/user-attachments/assets/83fa75d7-4dc8-4252-ae49-322efaa2c372" /></kbd>
 
-```
-Note - there are two main TYPES of workouts: Movement and Weightlifting.  Each of those two types contain several SUBTYPES of workouts.
-
-Movement-type workouts include Running, Walking, and Cycling by default, but other custom subtypes can be created by this application.
-Weightlifting-type workouts include Back Squats, Bench Press, and Dead Lift by default, but again, other custom subtypes can be created.
-```
+> Note - there are two main TYPES of workouts: Movement and Weightlifting.  Each of those two types contain several SUBTYPES of workouts.<br />Movement-type workouts include Running, Walking, and Cycling by default, but other custom subtypes can be created by this application.<br /> Weightlifting-type workouts include Back Squats, Bench Press, and Dead Lift by default, but again, other custom subtypes can be created.
 
 * When adding a custom Workout Subtype, you must first specify the overall Type:
+
 <kbd><img width="355" height="83" alt="009_AddWorkout" src="https://github.com/user-attachments/assets/5f81f2ce-5607-4c7f-832f-cb4a4a22677b" /></kbd>
 
 * Afterwards, upon entering a Workout name, you will either see a green confirmation message...
