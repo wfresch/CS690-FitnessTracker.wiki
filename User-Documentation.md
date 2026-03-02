@@ -26,6 +26,22 @@ This document is to show how to run and use a running application.
 
 <kbd><img width="261" height="39" alt="005_AddUser_Bad" src="https://github.com/user-attachments/assets/ada9a0ab-2f4c-4573-811b-434572f66017" /></kbd>
 
+* When renaming or removing a User, there must first exist at least one user.  If no users exist, then there is nothing to rename or remove, and a message is shown:
+
+<kbd><img width="308" height="16" alt="error_no_users" src="https://github.com/user-attachments/assets/77990453-eaf7-4637-b162-b1d420182643" /></kbd>
+
+However, as long as at least one User exists, the list of available users is shown:
+
+<kbd><img width="233" height="104" alt="006_SelectUsers" src="https://github.com/user-attachments/assets/8b7b0834-db6d-4fe2-914b-3738ff6d5127" /></kbd>
+
+* When removing a User, a prompt will double-check if you're sure:
+
+<kbd><img width="277" height="71" alt="007_DeletePrompt" src="https://github.com/user-attachments/assets/ee5364a9-8abb-4fb9-9aa2-7e326af46536" /></kbd>
+
+... and a confirmation will let you know once a user has been removed:
+
+<kbd><img width="189" height="20" alt="007_DeleteConfirmation" src="https://github.com/user-attachments/assets/89a1928f-04df-4e0e-82a4-cc03d1a77a70" /></kbd>
+
 
 
 * Use User Mode to log or view workouts
