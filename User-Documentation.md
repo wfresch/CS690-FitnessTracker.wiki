@@ -68,6 +68,22 @@ However, as long as at least one User exists, the list of available users is sho
 
 <kbd><img width="394" height="25" alt="error_no_custom_workout_subtypes" src="https://github.com/user-attachments/assets/4583d0f4-3557-4a6c-9200-40a1265c9ca1" /></kbd>
 
+* However, as long as at least one custom workout subtype exists, you will first see a list of custom workout subtypes:
+
+<kbd><img width="318" height="94" alt="Screenshot 2026-03-01 212110" src="https://github.com/user-attachments/assets/a4a28ad5-ad27-41c1-bd9a-1f0e97880894" /></kbd>
+
+* For renaming, after selecting from the list of workout subtypes, you will be asked for the new name of the specified workout subtype:
+
+<kbd><img width="320" height="25" alt="Screenshot 2026-03-01 212214" src="https://github.com/user-attachments/assets/a32642c5-7f81-49ec-8e3e-e7ac05e93009" /></kbd>
+
+* You will then be asked to confirm the change...
+
+<kbd><img width="447" height="78" alt="Screenshot 2026-03-01 212238" src="https://github.com/user-attachments/assets/c5eb5bd8-6524-4641-8fa2-580e85077456" /></kbd>
+
+* ... and then shown a confirmation message:
+
+<kbd><img width="336" height="38" alt="Screenshot 2026-03-01 213703" src="https://github.com/user-attachments/assets/0c7802a2-eb13-45f1-8b70-4c8ade135428" /></kbd>
+
 * Use User Mode to log or view workouts
   * (more)
 * Use Admin Mode to modify Users or custom Workout types.
