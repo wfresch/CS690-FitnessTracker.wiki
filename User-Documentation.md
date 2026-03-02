@@ -114,7 +114,55 @@ Once a user has been selected, the options are "Log Workout" or "View Stats":
 
 #### Log Movement Workout
 
+* The user will first be presented with a list of Movement workouts.  This list includes the standard "Running", "Walking", and "Biking", as well as any custom Movement workouts defined.  For example, the following screenshot also includes the custom Movement workout "Longboarding":
 
+<kbd><img width="228" height="103" alt="Screenshot 2026-03-01 215925" src="https://github.com/user-attachments/assets/3cca5721-3f71-4f90-a220-2698f83d360f" /></kbd>
+
+* Once a specific Movement type has been specified, there are 4 bits of information collected:
+
+_Units of distance:_
+
+<kbd><img width="514" height="71" alt="Screenshot 2026-03-01 215951" src="https://github.com/user-attachments/assets/6cdbdb20-0095-4a88-83f1-533ee40564fe" /></kbd>
+
+_Quantity for distance.  In this example, the user has specified "Miles" on the previous screen._
+
+<kbd><img width="315" height="20" alt="Screenshot 2026-03-01 220015" src="https://github.com/user-attachments/assets/2a05c20d-202d-4960-8867-8f2390a0bf38" /></kbd>
+
+_Units of time:_
+
+<kbd><img width="451" height="82" alt="Screenshot 2026-03-01 220032" src="https://github.com/user-attachments/assets/c39541bc-144f-466e-aeed-e6abe5eb8e75" /></kbd>
+
+_Quantity of time.  In this example, the user specified "Hours" on the previous screen._
+
+<kbd><img width="295" height="21" alt="Screenshot 2026-03-01 220048" src="https://github.com/user-attachments/assets/a1940a0f-186d-4b22-bee5-3740db778db4" /></kbd>
+
+* Once the required information message has been entered, a confirmation message is shown, and the user is returned to the User Options page.  In the below screenshot, the user recorded a Running workout:
+
+<kbd><img width="261" height="108" alt="Screenshot 2026-03-02 174300" src="https://github.com/user-attachments/assets/db61579a-ba0e-4c3d-ad93-d265e9c256cf" /></kbd>
+
+#### Log Weightlifting Workout
+
+* The user will first be presented with a list of Weightlifting workouts.  This list includes the standard "Back Squat", "Deadlift", "Bench Press", and "Front Squat", as well as any custom Weightlifting workouts defined.  For example, the following screenshot also includes the custom Weightlifting workout "Dumbbell Curls":
+
+<kbd><img width="262" height="120" alt="Screenshot 2026-03-01 220118" src="https://github.com/user-attachments/assets/c0cea34b-5fd3-478b-a29f-af9e7e7476df" /></kbd>
+
+* Once a specific Weightlifting type has been specified, there are 4 bits of information collected:
+
+_Units of weight:_
+
+<kbd><img width="321" height="21" alt="Screenshot 2026-03-01 220148" src="https://github.com/user-attachments/assets/4691c1ea-473c-4be8-b17e-42027d1a8d8d" /></kbd>
+
+_Quantity of weight, Number of sets, Number of reps.  In this example, the user has specified "Pounds" on the previous screen._
+
+<kbd><img width="307" height="58" alt="Screenshot 2026-03-01 220215" src="https://github.com/user-attachments/assets/0230daeb-ba19-4eb7-9f87-88f2e1f937c3" /></kbd>
+
+_Quantity of time.  In this example, the user specified "Hours" on the previous screen._
+
+<kbd><img width="295" height="21" alt="Screenshot 2026-03-01 220048" src="https://github.com/user-attachments/assets/a1940a0f-186d-4b22-bee5-3740db778db4" /></kbd>
+
+* Once the required information message has been entered, a confirmation message is shown, and the user is returned to the User Options page.  In the below screenshot, the user recorded a Running workout:
+
+<kbd><img width="261" height="108" alt="Screenshot 2026-03-02 174300" src="https://github.com/user-attachments/assets/db61579a-ba0e-4c3d-ad93-d265e9c256cf" /></kbd>
 
 
 #### View Stats
