@@ -102,6 +102,10 @@ However, as long as at least one User exists, the list of available users is sho
 
 <kbd><img width="233" height="104" alt="006_SelectUsers" src="https://github.com/user-attachments/assets/8b7b0834-db6d-4fe2-914b-3738ff6d5127" /></kbd>
 
+Once a user has been selected, the options are "Log Workout" or "View Stats":
+
+<kbd><img width="221" height="95" alt="Screenshot 2026-03-01 215847" src="https://github.com/user-attachments/assets/c1251ace-541d-48b5-b619-9d355d8921bb" /></kbd>
+
 #### Log Workout
 
 #### View Stats
