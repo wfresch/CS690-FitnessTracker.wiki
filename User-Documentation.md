@@ -156,14 +156,9 @@ _Quantity of weight, Number of sets, Number of reps.  In this example, the user 
 
 <kbd><img width="307" height="58" alt="Screenshot 2026-03-01 220215" src="https://github.com/user-attachments/assets/0230daeb-ba19-4eb7-9f87-88f2e1f937c3" /></kbd>
 
-_Quantity of time.  In this example, the user specified "Hours" on the previous screen._
+* Once the required information message has been entered, a confirmation message is shown, and the user is returned to the User Options page.  In the below screenshot, the user recorded a Front Squat workout:
 
-<kbd><img width="295" height="21" alt="Screenshot 2026-03-01 220048" src="https://github.com/user-attachments/assets/a1940a0f-186d-4b22-bee5-3740db778db4" /></kbd>
-
-* Once the required information message has been entered, a confirmation message is shown, and the user is returned to the User Options page.  In the below screenshot, the user recorded a Running workout:
-
-<kbd><img width="261" height="108" alt="Screenshot 2026-03-02 174300" src="https://github.com/user-attachments/assets/db61579a-ba0e-4c3d-ad93-d265e9c256cf" /></kbd>
-
+<kbd><img width="294" height="106" alt="Screenshot 2026-03-02 174344" src="https://github.com/user-attachments/assets/7926765f-f1c4-4a88-b074-12cb9b9c896d" /></kbd>
 
 #### View Stats
 
