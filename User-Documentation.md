@@ -94,6 +94,14 @@ However, as long as at least one User exists, the list of available users is sho
 
 ### User Options
 
+Before entering the options for User Mode, at least one user must exist.  If no users have been created, an error message will be shown.  At that point, you can go create a User account via Manage Users.
+
+<kbd><img width="308" height="16" alt="error_no_users" src="https://github.com/user-attachments/assets/77990453-eaf7-4637-b162-b1d420182643" /></kbd>
+
+However, as long as at least one User exists, the list of available users is shown:
+
+<kbd><img width="233" height="104" alt="006_SelectUsers" src="https://github.com/user-attachments/assets/8b7b0834-db6d-4fe2-914b-3738ff6d5127" /></kbd>
+
 #### Log Workout
 
 #### View Stats
