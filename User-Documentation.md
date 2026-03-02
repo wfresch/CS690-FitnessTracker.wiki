@@ -14,6 +14,8 @@ This document is to show how to run and use a running application.
 
 <kbd><img width="260" height="102" alt="002_AdminMenu" src="https://github.com/user-attachments/assets/8ab34273-24b3-44ff-97b9-ae691205f618" /></kbd>
 
+#### Manage Users
+
 * For "Manage Users", there are options to Add or Remove a User:
 
 <kbd><img width="249" height="103" alt="003_ManageUsers" src="https://github.com/user-attachments/assets/161ee639-8035-4180-a718-cdccd77f4097" /></kbd>
@@ -26,7 +28,7 @@ This document is to show how to run and use a running application.
 
 <kbd><img width="261" height="39" alt="005_AddUser_Bad" src="https://github.com/user-attachments/assets/ada9a0ab-2f4c-4573-811b-434572f66017" /></kbd>
 
-* When renaming or removing a User, there must first exist at least one user.  If no users exist, then there is nothing to rename or remove, and a message is shown:
+* When removing a User, there must first exist at least one user.  If no users exist, then there is nothing to remove, and a message is shown:
 
 <kbd><img width="308" height="16" alt="error_no_users" src="https://github.com/user-attachments/assets/77990453-eaf7-4637-b162-b1d420182643" /></kbd>
 
@@ -41,6 +43,30 @@ However, as long as at least one User exists, the list of available users is sho
 ... and a confirmation will let you know once a user has been removed:
 
 <kbd><img width="189" height="20" alt="007_DeleteConfirmation" src="https://github.com/user-attachments/assets/89a1928f-04df-4e0e-82a4-cc03d1a77a70" /></kbd>
+
+#### Manage Workout Types
+
+* For "Manage Workout Types", there are options to Add, Rename, or Remove a Workout Type.
+
+<kbd><img width="245" height="103" alt="008_ManageWorkoutSubtypes" src="https://github.com/user-attachments/assets/83fa75d7-4dc8-4252-ae49-322efaa2c372" /></kbd>
+
+```
+Note - there are two main TYPES of workouts: Movement and Weightlifting.  Each of those two types contain several SUBTYPES of workouts.
+
+Movement-type workouts include Running, Walking, and Cycling by default, but other custom subtypes can be created by this application.
+Weightlifting-type workouts include Back Squats, Bench Press, and Dead Lift by default, but again, other custom subtypes can be created.
+```
+
+* When adding a custom Workout Subtype, you must first specify the overall Type:
+<kbd><img width="355" height="83" alt="009_AddWorkout" src="https://github.com/user-attachments/assets/5f81f2ce-5607-4c7f-832f-cb4a4a22677b" /></kbd>
+
+* Afterwards, upon entering a Workout name, you will either see a green confirmation message...
+
+<kbd><img width="385" height="36" alt="Screenshot 2026-03-01 203533" src="https://github.com/user-attachments/assets/d02174fa-628f-4f3a-8ba0-6947546a20e0" /></kbd>
+
+... or a a red message letting you know a particular workout name already exists:
+
+<kbd><img width="384" height="38" alt="Screenshot 2026-03-01 203551" src="https://github.com/user-attachments/assets/d1a81aba-2da8-452a-92df-f59291253ada" /></kbd>
 
 
 
