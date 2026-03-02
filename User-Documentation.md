@@ -94,7 +94,7 @@ However, as long as at least one User exists, the list of available users is sho
 
 ### User Options
 
-Before entering the options for User Mode, at least one user must exist.  If no users have been created, an error message will be shown.  At that point, you can go create a User account via Manage Users.
+Before entering the options for User Mode, at least one user must exist.  If no users have been created, an error message will be shown.  At that point, you can go create a User account via [Manage Users](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-users).
 
 <kbd><img width="308" height="16" alt="error_no_users" src="https://github.com/user-attachments/assets/77990453-eaf7-4637-b162-b1d420182643" /></kbd>
 
