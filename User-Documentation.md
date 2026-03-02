@@ -108,6 +108,15 @@ Once a user has been selected, the options are "Log Workout" or "View Stats":
 
 #### Log Workout
 
+* When logging a workout, you must first select the overall workout type of "Movement" or "Weightlifting":
+
+<kbd><img width="338" height="75" alt="Screenshot 2026-03-01 215904" src="https://github.com/user-attachments/assets/3b16b832-c9fb-415f-93c6-495c570b2cdb" /></kbd>
+
+#### Log Movement Workout
+
+
+
+
 #### View Stats
 
 
