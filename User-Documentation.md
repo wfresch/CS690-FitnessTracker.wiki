@@ -162,5 +162,10 @@ _Quantity of weight, Number of sets, Number of reps.  In this example, the user 
 
 #### View Stats
 
+* When viewing stats, the user must first specify a timespan:
 
+<kbd><img width="161" height="74" alt="Screenshot 2026-03-01 220241" src="https://github.com/user-attachments/assets/e5e3684c-db81-48d1-9b6a-8e2b5b0190e0" /></kbd>
 
+* Once a timespan has been chosen, a list of workouts are displayed for the given User and time period:
+
+<kbd><img width="533" height="98" alt="Screenshot 2026-03-01 220326" src="https://github.com/user-attachments/assets/63d513e0-f5e5-4f26-829e-886f36b8fb6d" /></kbd>
