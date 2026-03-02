@@ -4,6 +4,17 @@ This document is to show how to run and use a running application.
 * You can follow the steps in the [deployment documentation](Deployment-Documentation) to run the application locally.
 
 ## Usage
+
+### Quick Links
+[Admin Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#admin-options)<br/>
+    [Manage Users](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-users)<br/>
+    [Manage Workout Types](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-workout-types)<br/>
+[User Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#user-options)<br/>
+    [Log Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-workout)<br/>
+        [Log Movement Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-movement-workout)<br/>
+        [Log Weightlifting Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-weightlifting-workout)<br/>
+    [View Stats](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#view-stats)<br/>
+
 * You will initially see a Main menu prompting you for Admin or User Mode:
 
 <kbd><img width="190" height="94" alt="001_MainMenu" src="https://github.com/user-attachments/assets/9d77ce53-7469-43cc-9b91-4a78b5853659" /></kbd>
