@@ -84,7 +84,13 @@ However, as long as at least one User exists, the list of available users is sho
 
 <kbd><img width="336" height="38" alt="Screenshot 2026-03-01 213703" src="https://github.com/user-attachments/assets/0c7802a2-eb13-45f1-8b70-4c8ade135428" /></kbd>
 
-* Use User Mode to log or view workouts
-  * (more)
-* Use Admin Mode to modify Users or custom Workout types.
-  * (more)
+* Removing a workout subtype is similar in that, upon selecting from the list of existing workout subtypes, you will first be asked to confirm the change:
+
+<kbd><img width="310" height="77" alt="Screenshot 2026-03-01 214706" src="https://github.com/user-attachments/assets/c746201b-9bec-4a1d-acc3-11009b85970b" /></kbd>
+
+* ... and then shown a confirmation message:
+
+<kbd><img width="292" height="85" alt="Screenshot 2026-03-01 215241" src="https://github.com/user-attachments/assets/45362bfc-0ad6-4b25-affc-acdfa63f050e" /></kbd>
+
+
+
