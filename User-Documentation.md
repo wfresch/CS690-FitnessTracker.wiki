@@ -64,7 +64,9 @@ However, as long as at least one User exists, the list of available users is sho
 
 <kbd><img width="384" height="38" alt="Screenshot 2026-03-01 203551" src="https://github.com/user-attachments/assets/d1a81aba-2da8-452a-92df-f59291253ada" /></kbd>
 
+* When renaming or removing a workout subtype, there must first exist at least one custom workout subtype.  If none exist, then there is nothing to rename or remove, and a message is shown:
 
+<kbd><img width="394" height="25" alt="error_no_custom_workout_subtypes" src="https://github.com/user-attachments/assets/4583d0f4-3557-4a6c-9200-40a1265c9ca1" /></kbd>
 
 * Use User Mode to log or view workouts
   * (more)
