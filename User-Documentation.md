@@ -6,16 +6,19 @@ This document is to show how to run and use a running application.
 ## Usage
 
 ### Quick Links
-[Admin Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#admin-options)<br/>
-    [Manage Users](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-users)<br/>
-    [Manage Workout Types](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-workout-types)<br/>
-[User Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#user-options)<br/>
-    [Log Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-workout)<br/>
-        [Log Movement Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-movement-workout)<br/>
-        [Log Weightlifting Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-weightlifting-workout)<br/>
-    [View Stats](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#view-stats)<br/>
+Main Menu - Select User Mode or Admin Mode
+  * [Admin Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#admin-options)
+    * [Manage Users](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-users)
+    * [Manage Workout Types](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#manage-workout-types)
+  * [User Options](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#user-options)
+    * [Log Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-workout)
+      * [Log Movement Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-movement-workout)
+      * [Log Weightlifting Workout](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#log-weightlifting-workout)
+    * [View Stats](https://github.com/wfresch/CS690-FitnessTracker/wiki/User-Documentation#view-stats)
 
-* You will initially see a Main menu prompting you for Admin or User Mode:
+***
+
+Main Menu - You will initially see a Main menu prompting you for Admin or User Mode:
 
 <kbd><img width="190" height="94" alt="001_MainMenu" src="https://github.com/user-attachments/assets/9d77ce53-7469-43cc-9b91-4a78b5853659" /></kbd>
 
