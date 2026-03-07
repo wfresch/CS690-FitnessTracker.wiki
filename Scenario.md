@@ -6,9 +6,9 @@ Ryan wakes up feeling a mix of determination and frustration. Last night, Ryan d
 But as Ryan ties the laces, a thought creeps in: “How will I know if I’m making progress?” It’s easy to start strong, but staying consistent has always been the hard part.
 
 ### Late Morning
-Ryan manages a quick run before heading to work. It wasn’t a long run—just a couple of laps around the block—but it feels good to get moving.
+Ryan manages a quick run before heading to work. It wasn’t a long run; just a couple of laps around the block, but it feels good to get moving.
 
-At work, a colleague mentions their gym routine and how they’ve been tracking their progress. “I use an app to log my workouts, but honestly, it’s too complicated. I end up skipping it half the time,” they say. Ryan nods, thinking about how simplicityis key.
+At work, a colleague mentions their gym routine and how they’ve been tracking their progress. “I use an app to log my workouts, but honestly, it’s too complicated. I end up skipping it half the time,” they say. Ryan nods, thinking about how simplicity is key.
 
 ### Lunch
 Over lunch, Ryan starts brainstorming how to track progress. A notebook seems old-fashioned, and most fitness apps seem too cluttered with features.
