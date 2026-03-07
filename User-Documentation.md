@@ -17,7 +17,8 @@ This document is to show how to run and use a running application.
 
 ***
 
-Main Menu - You will initially see a Main menu prompting you for Admin or User Mode:
+### Main Menu 
+You will initially see a Main menu prompting you for Admin or User Mode:
 
 <kbd><img width="190" height="94" alt="001_MainMenu" src="https://github.com/user-attachments/assets/9d77ce53-7469-43cc-9b91-4a78b5853659" /></kbd>
 
