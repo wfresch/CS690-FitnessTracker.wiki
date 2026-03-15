@@ -38,7 +38,7 @@ Please note:
 [FR3: When User mode is chosen, provide a menu to Log Workout or View Stats](https://github.com/wfresch/CS690-FitnessTracker/issues/4)\
 [FR4: When Log Workout is chosen, provide a menu to select type of Workout: Movement or Weightlifting](https://github.com/wfresch/CS690-FitnessTracker/issues/5)\
 [FR5: When Movement workout type is chosen, provide a menu to select a subtype: Run, Walk, Bike, and more](https://github.com/wfresch/CS690-FitnessTracker/issues/6)\
-[FR6: For any Movement type workout, prompt user for the required information](https://github.com/wfresch/CS690-FitnessTracker/issues/7):
+[FR6: For any Movement type workout, prompt user for the required information](https://github.com/wfresch/CS690-FitnessTracker/issues/7)\
 [FR7: The system shall store Movement Workout data in a persistent way](https://github.com/wfresch/CS690-FitnessTracker/issues/8)
 
 **Non-Functional Requirements:**\
