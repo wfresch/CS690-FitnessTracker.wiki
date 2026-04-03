@@ -178,7 +178,7 @@ Please note:
 [FR18: When Manage Movement Workouts is chosen, provide a menu to Add, Rename, or Remove Movement Workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/28)\
 [FR20: The system shall store Movement Workout data in a persistent way](https://github.com/wfresch/CS690-FitnessTracker/issues/29)\
 [FR21: Once a Movement Workout is chosen for rename, prompt user for new Movement name.](https://github.com/wfresch/CS690-FitnessTracker/issues/32)\
-[FR16: Upon confirmation, the system shall rename the Movement workout type and modify all associated workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/24)
+[FR35: Upon confirmation, the system shall rename the Movement workout type and modify all associated workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/49)
 
 **Non-Functional Requirements:**\
 [NFR6: A default set of Movement Workouts exist and cannot be modified or removed.](https://github.com/wfresch/CS690-FitnessTracker/issues/32)\
