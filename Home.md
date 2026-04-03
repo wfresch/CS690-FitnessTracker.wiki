@@ -87,12 +87,10 @@ Please note:
 [FR2: For User mode, provide a menu to choose User](https://github.com/wfresch/CS690-FitnessTracker/issues/2)\
 [FR3: When User mode is chosen, provide a menu to Log Workout or View Stats](https://github.com/wfresch/CS690-FitnessTracker/issues/4)\
 [FR32: When View Workouts is chosen, prompt user to specify timeframe](https://github.com/wfresch/CS690-FitnessTracker/issues/12)\
-[FR33: When Custom timeframe is chosen, prompt user for start-date and stop-date](https://github.com/wfresch/CS690-FitnessTracker/issues/13)\
 [FR34: For the chosen timeframe, display a list of workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/15)
 
 **Non-Functional Requirements:**\
 [NFR1: If no users exist, provide a message asking user to first create a User in Admin mode](https://github.com/wfresch/CS690-FitnessTracker/issues/3)\
-[NFR13: When Custom timeframe is chosen, dates must be validated)](https://github.com/wfresch/CS690-FitnessTracker/issues/14)
 
 ##	Manage Users
 ### UC3: Add a User
