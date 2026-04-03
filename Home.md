@@ -129,7 +129,7 @@ Please note:
 [FR11: For Admin mode, provide a menu to Manage Users or Manage Workout Types](https://github.com/wfresch/CS690-FitnessTracker/issues/16)\
 [FR12: When Manage Users is chosen, provide a menu to Add a User or Remove a User](https://github.com/wfresch/CS690-FitnessTracker/issues/17)\
 [FR15: When Remove a User is chosen, provide a menu of existing users](https://github.com/wfresch/CS690-FitnessTracker/issues/22)\
-[FR16: Upon confirmation, the system shall remove User and associated workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/24)
+[FR16: Upon confirmation, the system shall remove the specified User](https://github.com/wfresch/CS690-FitnessTracker/issues/24)
 
 **Non-Functional Requirements:**\
 [NFR3: If no users exist and Remove a User is chosen, display a message stating that no users exist.](https://github.com/wfresch/CS690-FitnessTracker/issues/21)\
@@ -201,7 +201,7 @@ Please note:
 [FR17: When Manage Workouts is chosen, provide a menu to Manage Movement Workouts or Manage Weightlifting Workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/27)\
 [FR18: When Manage Movement Workouts is chosen, provide a menu to Add, Rename, or Remove Movement Workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/28)\
 [FR22: When Remove Movement Workout is chosen, provide a menu for existing Movement types](https://github.com/wfresch/CS690-FitnessTracker/issues/35)\
-[FR23: Upon confirmation, the system shall remove the Movement workout type and remove all associated workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/36)
+[FR23: Upon confirmation, the system shall remove the specified Movement workout subtype](https://github.com/wfresch/CS690-FitnessTracker/issues/36)
 
 **Non-Functional Requirements:**\
 [NFR6: A default set of Movement Workouts exist and cannot be modified or removed.](https://github.com/wfresch/CS690-FitnessTracker/issues/32)\
@@ -274,7 +274,7 @@ Please note:
 [FR17: When Manage Workouts is chosen, provide a menu to Manage Movement Workouts or Manage Weightlifting Workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/27)\
 [FR24: When Manage Weightlifting Workout Types is chosen, provide a menu to Add, Rename, or Remove Weightlifting Workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/37)\
 [FR30: When Remove Weightlifting Workout is chosen, provide a menu for existing Weightlifting types](https://github.com/wfresch/CS690-FitnessTracker/issues/47)\
-[FR31: Upon confirmation, the system shall remove the Weightlifting workout type and remove all associated workouts](https://github.com/wfresch/CS690-FitnessTracker/issues/48)
+[FR31: Upon confirmation, the system shall remove the specified Weightlifting workout subtype](https://github.com/wfresch/CS690-FitnessTracker/issues/48)
 
 **Non-Functional Requirements:**\
 [NFR10: A default set of Weightlifting Workouts exist and cannot be modified or removed.](https://github.com/wfresch/CS690-FitnessTracker/issues/41)\
